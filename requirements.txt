@@ -1,0 +1,9 @@
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+langchain-community
+chromadb
+groq
+google-genai
+httpx
+python-dotenv
