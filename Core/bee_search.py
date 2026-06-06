@@ -43,7 +43,7 @@ def bee_reasoning(query, data):
 
     try:
         response = client.models.generate_content(
-            model='gemini-3.1-flash-lite-preview',
+            model=,
             contents=full_prompt,
             config=types.GenerateContentConfig(
                 safety_settings=[
